@@ -9,6 +9,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1
     },
     {
+      url: `${SITE.url}/portfolio`,
+      changeFrequency: "monthly",
+      priority: 0.8
+    },
+    {
       url: `${SITE.url}/cases/silver3`,
       changeFrequency: "monthly",
       priority: 0.8
