@@ -19,7 +19,7 @@ function Gomo() {
 }
 
 export function Demo() {
-  const { language } = useLanguage();
+  const language = useLanguage();
   const en = language === "en";
 
   return (
@@ -28,7 +28,7 @@ export function Demo() {
         <a href="#top" className={styles.brand}>
           <Image alt="Lívia Moraes" src="/assets/portfolio/livia/marca.svg" width={444} height={100} />
         </a>
-        <Link href="/portfolio" className={styles.back} aria-label={en ? "Back to Rickson.dev portfolio" : "Voltar ao portfólio de Rickson.dev"}>
+        <Link href="/#projects" className={styles.back} aria-label={en ? "Back to projects on Rickson.dev" : "Voltar aos projetos de Rickson.dev"}>
           <span aria-hidden="true">←</span> Rickson.dev
         </Link>
       </header>
@@ -94,7 +94,7 @@ export function Demo() {
             : "Rickson de Oliveira Viana criou este site para mostrar como uma designer pode apresentar seu trabalho na internet. A personagem Lívia Moraes e a marca Gomo são fictícias."}
         </p>
         <div className={styles.links}>
-          <Link href="/portfolio">{en ? "All projects" : "Todos os projetos"}</Link>
+          <Link href="/#projects">{en ? "Rickson’s projects" : "Projetos do Rickson"}</Link>
           <a href="#top">{en ? "Back to top" : "Voltar ao topo"} ↑</a>
         </div>
       </footer>

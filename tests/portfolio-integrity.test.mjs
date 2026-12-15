@@ -11,7 +11,6 @@ const sourceFiles = [
   "src/features/portfolio/ui/PortfolioRuntime.tsx",
   "src/features/portfolio/ui/MagicRouteTransition.tsx",
   "src/app/cases/silver3/page.tsx",
-  "src/app/portfolio/Gallery.tsx",
   "src/app/portfolio/livia-moraes/page.tsx",
   "src/app/portfolio/livia-moraes/Demo.tsx",
   "src/app/portfolio/livia-moraes/demo.module.css",
@@ -115,7 +114,7 @@ test("visual runtime cache versions stay synchronized", () => {
   const runtimeVersions = combinedSource.match(/(?:portfolio|silver3-case)-runtime\.js\?v=([A-Za-z0-9-]+)/g) ?? [];
   assert.ok(runtimeVersions.length >= 4, "expected every runtime entry point to be versioned");
   assert.ok(
-    runtimeVersions.every((reference) => reference.endsWith("20261215-portfolio")),
+    runtimeVersions.every((reference) => reference.endsWith("20261118-lojas-padrao")),
     "runtime entry points must use the same fresh cache version"
   );
 });

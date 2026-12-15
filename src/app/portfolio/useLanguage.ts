@@ -1,4 +1,4 @@
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 
 const key = "rickson-portfolio-lang";
 
@@ -17,23 +17,11 @@ function subscribe(update: () => void) {
 }
 
 export function useLanguage() {
-  const stored = useSyncExternalStore(subscribe, readLanguage, () => "pt" as const);
-  const [selection, setSelection] = useState<"pt" | "en">();
-  const language = selection ?? stored;
+  const language = useSyncExternalStore(subscribe, readLanguage, () => "pt" as const);
 
   useEffect(() => {
     document.documentElement.lang = language === "en" ? "en" : "pt-BR";
   }, [language]);
 
-  function toggleLanguage() {
-    const next = language === "en" ? "pt" : "en";
-    setSelection(next);
-    try {
-      localStorage.setItem(key, next);
-    } catch {
-      // Keep the selection for this page.
-    }
-  }
-
-  return { language, toggleLanguage };
+  return language;
 }
