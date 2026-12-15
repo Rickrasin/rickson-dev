@@ -661,6 +661,7 @@
 }
 
 @media (max-width: 760px) {
+  .topbar :global(.brand-link) { flex-shrink: 1; min-width: 0; margin-inline-end: 12px; }
   .topbar .backButton:global(.header-cta):global(.button) { display: inline-flex; }
   .backButton { min-width: 0; width: auto; }
   .backButton span { font-size: 0; }

@@ -2,7 +2,7 @@
   display: grid;
   width: clamp(180px, 18vw, 240px);
   max-width: 100%;
-  aspect-ratio: 1239 / 225;
+  aspect-ratio: 756 / 96;
 }
 
 .logo img {
