@@ -183,8 +183,7 @@ main {
 
 .rail-brand img {
   width: 42px;
-  height: 42px;
-  object-fit: contain;
+  height: auto;
   filter: drop-shadow(0 0 9px transparent);
   transition: transform 520ms var(--ease), filter 220ms ease-out;
 }
@@ -942,7 +941,7 @@ h1 {
     background: color-mix(in srgb, var(--page-bg) 88%, transparent);
   }
   .rail-brand { width: 38px; height: 38px; }
-  .rail-brand img { width: 31px; height: 31px; }
+  .rail-brand img { width: 31px; }
   .rail-nav {
     grid-auto-flow: column;
     justify-content: center;

@@ -126,14 +126,14 @@ function LanguageToggle() {
 function SideRail() {
   return (
     <aside aria-label="Navegação principal" className="side-rail">
-      <a aria-label="Rickson Dev" className="rail-brand" href="#hero">
+      <a className="rail-brand" href="#hero">
         <Image
-          alt=""
-          height={535}
-          priority
-          sizes="48px"
-          src="/assets/rickson-logo.svg?v=2"
-          width={759}
+          alt="Rickson.dev"
+          height={96}
+          preload
+          sizes="42px"
+          src="/assets/rickson-logo.svg"
+          width={135}
         />
       </a>
       <nav className="rail-nav">
@@ -174,7 +174,7 @@ function Topbar() {
   return (
     <header className="topbar">
       <a aria-label="Rickson.dev" className="brand-link" href="#hero">
-        <BrandLogo priority />
+        <BrandLogo preload />
       </a>
       <a className="button secondary header-cta button--header magnetic" href="#contact">
         <span data-i18n="header.cta">Falar sobre projeto</span>

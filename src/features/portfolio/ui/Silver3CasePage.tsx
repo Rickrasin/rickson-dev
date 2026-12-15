@@ -597,8 +597,8 @@ export function Silver3CasePage() {
       <canvas aria-hidden="true" className={styles.canvas} id="silver3-case-canvas" />
 
       <aside aria-label={language === "en" ? "Case navigation" : "Navegação do case"} className={`side-rail ${styles.rail}`}>
-        <Link aria-label="Rickson Dev" className="rail-brand" href="/#projects">
-          <Image alt="" height={535} priority sizes="42px" src="/assets/rickson-logo.svg?v=2" width={759} />
+        <Link className="rail-brand" href="/#projects">
+          <Image alt="Rickson.dev" height={96} preload sizes="42px" src="/assets/rickson-logo.svg" width={135} />
         </Link>
         <nav className="rail-nav">
           {sectionIds.map((id, index) => (
@@ -619,7 +619,7 @@ export function Silver3CasePage() {
       </aside>
 
       <header className={`topbar ${styles.topbar}`}>
-        <Link aria-label="Rickson.dev" className="brand-link" href="/"><BrandLogo priority /></Link>
+        <Link aria-label="Rickson.dev" className="brand-link" href="/"><BrandLogo preload /></Link>
         <Link aria-label={content.back} className={`button secondary header-cta magnetic ${styles.backButton}`} data-route-transition href="/#projects">
           <span data-s3-i18n>← {content.back}</span>
         </Link>
