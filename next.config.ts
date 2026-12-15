@@ -20,6 +20,11 @@ const nextConfig: NextConfig = {
         permanent: true
       },
       {
+        source: "/portfolio",
+        destination: "/#projects",
+        permanent: false
+      },
+      {
         source: "/lojas-virtuais",
         destination: "/tray",
         permanent: true
