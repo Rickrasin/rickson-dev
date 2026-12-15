@@ -443,6 +443,10 @@ function ProjectsSection() {
           </a>
         </div>
 
+        <a className="inline-action magnetic" href="/portfolio">
+          <span data-i18n="cases.all">Ver todos os projetos</span>
+          <SpriteIcon id="icon-arrow" />
+        </a>
       </div>
     </section>
   );
